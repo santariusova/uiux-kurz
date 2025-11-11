@@ -1,0 +1,20 @@
+table {
+  border: 1px;
+  color: black;
+  padding: 10px 15px;
+  text-align: center;
+  border-spacing: 0;
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+th {
+  background-color: #56cff0;
+  font-weight: bold;
+  padding: 10px 15px;
+  text-align: center;
+}
